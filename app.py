@@ -74,7 +74,7 @@ PALETTE = {"navy": "#0B1F33", "teal": "#14B8A6", "blue": "#3B82F6", "gold": "#F5
            "red": "#EF4444", "muted": "#64748B", "grid": "#E2E8F0"}
 
 st.set_page_config(page_title="BizPulse AI | Decision Intelligence", page_icon="📊", layout="wide",
-                   initial_sidebar_state="expanded")
+                   initial_sidebar_state="auto")
 load_dotenv(ROOT / ".env")
 
 
@@ -144,6 +144,7 @@ def inject_styles() -> None:
       .st-key-topnav_home button, .st-key-topnav_about button, .st-key-topnav_contact button { width:100%; font-weight:700; }
       .st-key-responsive_navigation { display:none; }
       @keyframes bp-slide-in { from { opacity:0; transform:translateX(10px) scale(.99); } to { opacity:1; transform:translateX(0) scale(1); } }
+      @keyframes bp-sidebar-enter { from { opacity:.75; transform:translateX(-16px); } to { opacity:1; transform:translateX(0); } }
       .st-key-brand_home button { width:100%; text-align:left; justify-content:flex-start; border:0!important; background:transparent!important; color:#FFFFFF!important; padding:4px 0 0!important; font-family:'Manrope',sans-serif; font-size:1.42rem; font-weight:800; letter-spacing:-.045em; }
       .st-key-brand_home button:hover { color:#8DE7D9!important; }
       [data-testid="stMain"] a { color:#0F766E; }
@@ -162,7 +163,27 @@ def inject_styles() -> None:
       [data-testid="stMain"] [data-testid="stAlert"] { color:#102A43; border-radius:10px; }
       .bp-divider { border:0; border-top:1px solid #E2E8F0; margin:1rem 0; }
       @media (max-width: 850px) {
-        [data-testid="stSidebar"], [data-testid="stSidebarCollapsedControl"] { display:none!important; }
+        [data-testid="stSidebar"] {
+          display:block!important; position:fixed!important; inset:0 auto 0 0!important;
+          width:min(86vw,300px)!important; max-width:calc(100vw - 2.5rem)!important; height:100dvh!important;
+          z-index:1000000!important; transform:translateX(-105%); visibility:hidden;
+          transition:transform .24s cubic-bezier(.2,.75,.25,1), visibility .24s linear;
+          box-shadow:none; will-change:transform;
+        }
+        [data-testid="stSidebar"][data-collapsed="false"] {
+          transform:translateX(0); visibility:visible; box-shadow:18px 0 42px rgba(11,31,51,.24);
+          animation:bp-sidebar-enter .24s cubic-bezier(.2,.75,.25,1) both;
+        }
+        [data-testid="stSidebar"] [data-testid="stSidebarContent"] { height:100dvh!important; overflow-y:auto!important; }
+        [data-testid="stSidebar"] [data-testid="stSidebarCollapseButton"] { display:flex!important; justify-content:flex-end; padding:.25rem .5rem; }
+        [data-testid="stSidebar"] button[aria-label="Collapse sidebar"] { width:42px!important; height:42px!important; border:1px solid rgba(231,240,247,.25)!important; border-radius:11px!important; background:#15354F!important; }
+        [data-testid="stSidebar"] button[aria-label="Collapse sidebar"]:hover { background:#1D4A65!important; }
+        button[aria-label="Expand sidebar"] {
+          width:42px!important; height:42px!important; margin:.45rem!important; border:1px solid #D5E0E8!important;
+          border-radius:12px!important; background:#FFFFFF!important; color:#0B1F33!important;
+          box-shadow:0 4px 14px rgba(11,31,51,.12)!important; transition:transform .18s ease, box-shadow .18s ease;
+        }
+        button[aria-label="Expand sidebar"]:hover { transform:translateY(-1px); box-shadow:0 7px 18px rgba(11,31,51,.17)!important; }
         [data-testid="stMain"] { width:100%!important; min-width:0!important; }
         .block-container { max-width:100%; padding:4.5rem 1rem 2rem; }
         [data-testid="stHorizontalBlock"] { flex-wrap:wrap!important; gap:.75rem!important; width:100%; }
@@ -208,6 +229,10 @@ def inject_styles() -> None:
         .bp-hero p { font-size:.94rem; }
         .bp-feature, .bp-step, .bp-card { padding:15px; }
         [data-testid="stPlotlyChart"] { padding:3px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        [data-testid="stSidebar"], [data-testid="stSidebar"][data-collapsed="false"],
+        button[aria-label="Expand sidebar"] { animation:none!important; transition:none!important; }
       }
     </style>
     """, unsafe_allow_html=True)
