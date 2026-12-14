@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="500" viewBox="0 0 720 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="60" y1="28" x2="657" y2="472" gradientUnits="userSpaceOnUse"><stop stop-color="#E6F7F3"/><stop offset="1" stop-color="#EEF2FA"/></linearGradient>
+    <filter id="shadow" x="107" y="67" width="506" height="374" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#102A43" flood-opacity=".13"/></filter>
+  </defs>
+  <rect width="720" height="500" rx="32" fill="url(#bg)"/>
+  <circle cx="103" cy="120" r="29" fill="#CBEDE6"/><circle cx="620" cy="382" r="51" fill="#DDE6F7"/>
+  <g filter="url(#shadow)">
+    <rect x="135" y="88" width="450" height="324" rx="24" fill="white"/>
+    <rect x="172" y="127" width="376" height="237" rx="18" fill="#F8FAFC" stroke="#E3EAF0"/>
+    <path d="m187 148 173 132 173-132" stroke="#0F766E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m187 343 120-102M533 343 413 241" stroke="#9AB9C5" stroke-width="8" stroke-linecap="round"/>
+    <rect x="244" y="316" width="232" height="20" rx="10" fill="#E5F7F3"/>
+    <text x="274" y="330" fill="#0F766E" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1">LET'S BUILD CLARITY</text>
+  </g>
+  <path d="M77 275c26-18 50-19 73-5" stroke="#72B7AC" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 10"/>
+  <circle cx="603" cy="124" r="24" fill="#0F766E"/>
+  <path d="M592 124h22m-11-11v22" stroke="white" stroke-width="4" stroke-linecap="round"/>
+</svg>

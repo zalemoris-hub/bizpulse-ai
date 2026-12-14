@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="38" y1="10" x2="660" y2="500" gradientUnits="userSpaceOnUse"><stop stop-color="#E4F6F2"/><stop offset="1" stop-color="#EDF2FB"/></linearGradient>
+    <filter id="shadow" x="65" y="48" width="590" height="430" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#102A43" flood-opacity=".12"/></filter>
+  </defs>
+  <rect width="720" height="520" rx="32" fill="url(#bg)"/>
+  <circle cx="94" cy="91" r="34" fill="#C9EDE6"/><circle cx="622" cy="421" r="49" fill="#D9E3F6"/>
+  <g filter="url(#shadow)">
+    <rect x="91" y="77" width="538" height="364" rx="24" fill="white"/>
+    <rect x="116" y="103" width="242" height="310" rx="18" fill="#F4F7FA"/>
+    <rect x="137" y="126" width="104" height="12" rx="6" fill="#0B1F33"/>
+    <rect x="137" y="150" width="174" height="8" rx="4" fill="#C3D1DC"/>
+    <rect x="137" y="174" width="195" height="89" rx="12" fill="white" stroke="#E1E9EF"/>
+    <path d="M154 240h159M154 220h159M154 200h159" stroke="#E9EEF3"/>
+    <path d="m157 231 24-17 24 8 24-24 24 8 24-17 31 9" stroke="#0F766E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="137" y="278" width="195" height="103" rx="12" fill="white" stroke="#E1E9EF"/>
+    <circle cx="166" cy="311" r="10" fill="#0F766E"/><rect x="186" y="305" width="118" height="8" rx="4" fill="#B9C8D4"/>
+    <circle cx="166" cy="340" r="10" fill="#38BDF8"/><rect x="186" y="334" width="96" height="8" rx="4" fill="#B9C8D4"/>
+    <circle cx="166" cy="369" r="10" fill="#A78BFA"/><rect x="186" y="363" width="105" height="8" rx="4" fill="#B9C8D4"/>
+    <rect x="383" y="103" width="219" height="310" rx="18" fill="#FBFCFD" stroke="#E7EDF2"/>
+    <rect x="405" y="125" width="107" height="10" rx="5" fill="#102A43"/>
+    <rect x="405" y="147" width="155" height="7" rx="3.5" fill="#CBD6DF"/>
+    <circle cx="492" cy="226" r="48" fill="#DDF5EF"/>
+    <path d="M451 233c15-5 28-18 39-36 10 17 24 31 43 39" stroke="#0F766E" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="491" cy="197" r="17" fill="#F2B89B"/>
+    <path d="M463 267c7-22 19-34 31-34 13 0 25 12 32 34" fill="#0B1F33"/>
+    <path d="M435 309h115M435 329h142M435 349h123" stroke="#D9E2E9" stroke-width="7" stroke-linecap="round"/>
+    <rect x="435" y="371" width="96" height="22" rx="11" fill="#E4F7F3"/>
+    <text x="454" y="386" fill="#0F766E" font-family="Arial,sans-serif" font-size="10" font-weight="700">INSIGHT</text>
+  </g>
+  <path d="M63 348c23 14 32 31 29 51" stroke="#75B9AE" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 10"/>
+</svg>
