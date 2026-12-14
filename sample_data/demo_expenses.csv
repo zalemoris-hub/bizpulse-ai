@@ -1,0 +1,721 @@
+expense_id,expense_date,branch,expense_category,amount
+E00001,2025-01-15,Harbor,Payroll,1303.62
+E00002,2025-01-15,Harbor,Rent,530.8
+E00003,2025-01-15,Harbor,Utilities,140.22
+E00004,2025-01-15,Harbor,Marketing,155.12
+E00005,2025-01-15,Harbor,Other,99.84
+E00006,2025-01-15,Midtown,Payroll,1367.85
+E00007,2025-01-15,Midtown,Rent,429.77
+E00008,2025-01-15,Midtown,Utilities,135.23
+E00009,2025-01-15,Midtown,Marketing,134.19
+E00010,2025-01-15,Midtown,Other,92.3
+E00011,2025-01-15,North Market,Payroll,1047.92
+E00012,2025-01-15,North Market,Rent,432.81
+E00013,2025-01-15,North Market,Utilities,120.65
+E00014,2025-01-15,North Market,Marketing,132.34
+E00015,2025-01-15,North Market,Other,83.19
+E00016,2025-01-15,Riverside,Payroll,1013.26
+E00017,2025-01-15,Riverside,Rent,371.78
+E00018,2025-01-15,Riverside,Utilities,110.1
+E00019,2025-01-15,Riverside,Marketing,152.81
+E00020,2025-01-15,Riverside,Other,79.4
+E00021,2025-01-15,Old Town,Payroll,987.03
+E00022,2025-01-15,Old Town,Rent,368.15
+E00023,2025-01-15,Old Town,Utilities,99.13
+E00024,2025-01-15,Old Town,Marketing,128.65
+E00025,2025-01-15,Old Town,Other,79.04
+E00026,2025-01-15,West End,Payroll,996.89
+E00027,2025-01-15,West End,Rent,324.45
+E00028,2025-01-15,West End,Utilities,100.16
+E00029,2025-01-15,West End,Marketing,130.1
+E00030,2025-01-15,West End,Other,78.15
+E00031,2025-02-15,Harbor,Payroll,1218.66
+E00032,2025-02-15,Harbor,Rent,494.36
+E00033,2025-02-15,Harbor,Utilities,158.62
+E00034,2025-02-15,Harbor,Marketing,183.69
+E00035,2025-02-15,Harbor,Other,111.74
+E00036,2025-02-15,Midtown,Payroll,1290.74
+E00037,2025-02-15,Midtown,Rent,482.54
+E00038,2025-02-15,Midtown,Utilities,137.06
+E00039,2025-02-15,Midtown,Marketing,155.6
+E00040,2025-02-15,Midtown,Other,94.29
+E00041,2025-02-15,North Market,Payroll,1067.07
+E00042,2025-02-15,North Market,Rent,460.28
+E00043,2025-02-15,North Market,Utilities,125.23
+E00044,2025-02-15,North Market,Marketing,151.43
+E00045,2025-02-15,North Market,Other,81.02
+E00046,2025-02-15,Riverside,Payroll,1121.96
+E00047,2025-02-15,Riverside,Rent,378.68
+E00048,2025-02-15,Riverside,Utilities,115.09
+E00049,2025-02-15,Riverside,Marketing,156.06
+E00050,2025-02-15,Riverside,Other,88.84
+E00051,2025-02-15,Old Town,Payroll,894.6
+E00052,2025-02-15,Old Town,Rent,342.91
+E00053,2025-02-15,Old Town,Utilities,107.53
+E00054,2025-02-15,Old Town,Marketing,126.25
+E00055,2025-02-15,Old Town,Other,68.84
+E00056,2025-02-15,West End,Payroll,832.17
+E00057,2025-02-15,West End,Rent,273.42
+E00058,2025-02-15,West End,Utilities,107.63
+E00059,2025-02-15,West End,Marketing,129.48
+E00060,2025-02-15,West End,Other,78.95
+E00061,2025-03-15,Harbor,Payroll,1314.94
+E00062,2025-03-15,Harbor,Rent,483.38
+E00063,2025-03-15,Harbor,Utilities,157.64
+E00064,2025-03-15,Harbor,Marketing,167.59
+E00065,2025-03-15,Harbor,Other,93.38
+E00066,2025-03-15,Midtown,Payroll,1173.4
+E00067,2025-03-15,Midtown,Rent,477.58
+E00068,2025-03-15,Midtown,Utilities,127.34
+E00069,2025-03-15,Midtown,Marketing,150.98
+E00070,2025-03-15,Midtown,Other,93.05
+E00071,2025-03-15,North Market,Payroll,1114.91
+E00072,2025-03-15,North Market,Rent,417.69
+E00073,2025-03-15,North Market,Utilities,148.04
+E00074,2025-03-15,North Market,Marketing,147.83
+E00075,2025-03-15,North Market,Other,92.48
+E00076,2025-03-15,Riverside,Payroll,917.19
+E00077,2025-03-15,Riverside,Rent,419.49
+E00078,2025-03-15,Riverside,Utilities,113.52
+E00079,2025-03-15,Riverside,Marketing,142.0
+E00080,2025-03-15,Riverside,Other,93.84
+E00081,2025-03-15,Old Town,Payroll,928.82
+E00082,2025-03-15,Old Town,Rent,336.5
+E00083,2025-03-15,Old Town,Utilities,99.76
+E00084,2025-03-15,Old Town,Marketing,133.66
+E00085,2025-03-15,Old Town,Other,78.04
+E00086,2025-03-15,West End,Payroll,887.1
+E00087,2025-03-15,West End,Rent,311.19
+E00088,2025-03-15,West End,Utilities,116.12
+E00089,2025-03-15,West End,Marketing,135.18
+E00090,2025-03-15,West End,Other,72.1
+E00091,2025-04-15,Harbor,Payroll,1134.86
+E00092,2025-04-15,Harbor,Rent,559.64
+E00093,2025-04-15,Harbor,Utilities,158.88
+E00094,2025-04-15,Harbor,Marketing,178.26
+E00095,2025-04-15,Harbor,Other,113.02
+E00096,2025-04-15,Midtown,Payroll,1142.51
+E00097,2025-04-15,Midtown,Rent,429.93
+E00098,2025-04-15,Midtown,Utilities,137.2
+E00099,2025-04-15,Midtown,Marketing,144.77
+E00100,2025-04-15,Midtown,Other,88.05
+E00101,2025-04-15,North Market,Payroll,1125.62
+E00102,2025-04-15,North Market,Rent,429.9
+E00103,2025-04-15,North Market,Utilities,110.79
+E00104,2025-04-15,North Market,Marketing,144.77
+E00105,2025-04-15,North Market,Other,78.76
+E00106,2025-04-15,Riverside,Payroll,991.29
+E00107,2025-04-15,Riverside,Rent,383.78
+E00108,2025-04-15,Riverside,Utilities,126.35
+E00109,2025-04-15,Riverside,Marketing,140.43
+E00110,2025-04-15,Riverside,Other,81.78
+E00111,2025-04-15,Old Town,Payroll,927.38
+E00112,2025-04-15,Old Town,Rent,324.95
+E00113,2025-04-15,Old Town,Utilities,108.39
+E00114,2025-04-15,Old Town,Marketing,136.73
+E00115,2025-04-15,Old Town,Other,78.69
+E00116,2025-04-15,West End,Payroll,927.82
+E00117,2025-04-15,West End,Rent,363.55
+E00118,2025-04-15,West End,Utilities,117.42
+E00119,2025-04-15,West End,Marketing,111.49
+E00120,2025-04-15,West End,Other,72.66
+E00121,2025-05-15,Harbor,Payroll,1314.32
+E00122,2025-05-15,Harbor,Rent,488.2
+E00123,2025-05-15,Harbor,Utilities,139.46
+E00124,2025-05-15,Harbor,Marketing,183.52
+E00125,2025-05-15,Harbor,Other,106.83
+E00126,2025-05-15,Midtown,Payroll,1092.79
+E00127,2025-05-15,Midtown,Rent,400.84
+E00128,2025-05-15,Midtown,Utilities,130.6
+E00129,2025-05-15,Midtown,Marketing,155.57
+E00130,2025-05-15,Midtown,Other,100.39
+E00131,2025-05-15,North Market,Payroll,1006.55
+E00132,2025-05-15,North Market,Rent,416.67
+E00133,2025-05-15,North Market,Utilities,107.78
+E00134,2025-05-15,North Market,Marketing,131.97
+E00135,2025-05-15,North Market,Other,82.5
+E00136,2025-05-15,Riverside,Payroll,1009.67
+E00137,2025-05-15,Riverside,Rent,377.09
+E00138,2025-05-15,Riverside,Utilities,118.86
+E00139,2025-05-15,Riverside,Marketing,123.97
+E00140,2025-05-15,Riverside,Other,81.96
+E00141,2025-05-15,Old Town,Payroll,940.92
+E00142,2025-05-15,Old Town,Rent,332.59
+E00143,2025-05-15,Old Town,Utilities,111.07
+E00144,2025-05-15,Old Town,Marketing,110.48
+E00145,2025-05-15,Old Town,Other,73.37
+E00146,2025-05-15,West End,Payroll,934.09
+E00147,2025-05-15,West End,Rent,286.93
+E00148,2025-05-15,West End,Utilities,105.87
+E00149,2025-05-15,West End,Marketing,111.15
+E00150,2025-05-15,West End,Other,68.24
+E00151,2025-06-15,Harbor,Payroll,1416.14
+E00152,2025-06-15,Harbor,Rent,476.68
+E00153,2025-06-15,Harbor,Utilities,164.12
+E00154,2025-06-15,Harbor,Marketing,172.85
+E00155,2025-06-15,Harbor,Other,103.04
+E00156,2025-06-15,Midtown,Payroll,1261.45
+E00157,2025-06-15,Midtown,Rent,482.2
+E00158,2025-06-15,Midtown,Utilities,137.17
+E00159,2025-06-15,Midtown,Marketing,158.16
+E00160,2025-06-15,Midtown,Other,84.88
+E00161,2025-06-15,North Market,Payroll,959.65
+E00162,2025-06-15,North Market,Rent,463.89
+E00163,2025-06-15,North Market,Utilities,139.35
+E00164,2025-06-15,North Market,Marketing,150.8
+E00165,2025-06-15,North Market,Other,75.9
+E00166,2025-06-15,Riverside,Payroll,969.4
+E00167,2025-06-15,Riverside,Rent,377.03
+E00168,2025-06-15,Riverside,Utilities,112.7
+E00169,2025-06-15,Riverside,Marketing,132.67
+E00170,2025-06-15,Riverside,Other,86.55
+E00171,2025-06-15,Old Town,Payroll,973.23
+E00172,2025-06-15,Old Town,Rent,417.31
+E00173,2025-06-15,Old Town,Utilities,106.01
+E00174,2025-06-15,Old Town,Marketing,133.93
+E00175,2025-06-15,Old Town,Other,81.65
+E00176,2025-06-15,West End,Payroll,949.58
+E00177,2025-06-15,West End,Rent,312.5
+E00178,2025-06-15,West End,Utilities,103.86
+E00179,2025-06-15,West End,Marketing,123.14
+E00180,2025-06-15,West End,Other,73.02
+E00181,2025-07-15,Harbor,Payroll,1286.73
+E00182,2025-07-15,Harbor,Rent,564.46
+E00183,2025-07-15,Harbor,Utilities,136.62
+E00184,2025-07-15,Harbor,Marketing,164.3
+E00185,2025-07-15,Harbor,Other,97.31
+E00186,2025-07-15,Midtown,Payroll,1160.68
+E00187,2025-07-15,Midtown,Rent,473.49
+E00188,2025-07-15,Midtown,Utilities,130.96
+E00189,2025-07-15,Midtown,Marketing,176.22
+E00190,2025-07-15,Midtown,Other,96.02
+E00191,2025-07-15,North Market,Payroll,1073.68
+E00192,2025-07-15,North Market,Rent,380.17
+E00193,2025-07-15,North Market,Utilities,140.48
+E00194,2025-07-15,North Market,Marketing,148.82
+E00195,2025-07-15,North Market,Other,98.3
+E00196,2025-07-15,Riverside,Payroll,980.98
+E00197,2025-07-15,Riverside,Rent,426.83
+E00198,2025-07-15,Riverside,Utilities,112.64
+E00199,2025-07-15,Riverside,Marketing,161.49
+E00200,2025-07-15,Riverside,Other,90.3
+E00201,2025-07-15,Old Town,Payroll,1016.38
+E00202,2025-07-15,Old Town,Rent,352.82
+E00203,2025-07-15,Old Town,Utilities,124.82
+E00204,2025-07-15,Old Town,Marketing,152.12
+E00205,2025-07-15,Old Town,Other,75.15
+E00206,2025-07-15,West End,Payroll,892.69
+E00207,2025-07-15,West End,Rent,368.34
+E00208,2025-07-15,West End,Utilities,85.89
+E00209,2025-07-15,West End,Marketing,132.27
+E00210,2025-07-15,West End,Other,76.88
+E00211,2025-08-15,Harbor,Payroll,1226.9
+E00212,2025-08-15,Harbor,Rent,417.96
+E00213,2025-08-15,Harbor,Utilities,150.06
+E00214,2025-08-15,Harbor,Marketing,161.86
+E00215,2025-08-15,Harbor,Other,91.35
+E00216,2025-08-15,Midtown,Payroll,1219.49
+E00217,2025-08-15,Midtown,Rent,509.1
+E00218,2025-08-15,Midtown,Utilities,133.37
+E00219,2025-08-15,Midtown,Marketing,178.41
+E00220,2025-08-15,Midtown,Other,100.83
+E00221,2025-08-15,North Market,Payroll,970.12
+E00222,2025-08-15,North Market,Rent,404.75
+E00223,2025-08-15,North Market,Utilities,133.6
+E00224,2025-08-15,North Market,Marketing,143.05
+E00225,2025-08-15,North Market,Other,92.93
+E00226,2025-08-15,Riverside,Payroll,997.35
+E00227,2025-08-15,Riverside,Rent,423.54
+E00228,2025-08-15,Riverside,Utilities,121.38
+E00229,2025-08-15,Riverside,Marketing,139.45
+E00230,2025-08-15,Riverside,Other,87.63
+E00231,2025-08-15,Old Town,Payroll,800.72
+E00232,2025-08-15,Old Town,Rent,342.72
+E00233,2025-08-15,Old Town,Utilities,105.4
+E00234,2025-08-15,Old Town,Marketing,143.56
+E00235,2025-08-15,Old Town,Other,68.96
+E00236,2025-08-15,West End,Payroll,879.71
+E00237,2025-08-15,West End,Rent,352.6
+E00238,2025-08-15,West End,Utilities,102.67
+E00239,2025-08-15,West End,Marketing,120.9
+E00240,2025-08-15,West End,Other,68.08
+E00241,2025-09-15,Harbor,Payroll,1257.3
+E00242,2025-09-15,Harbor,Rent,536.77
+E00243,2025-09-15,Harbor,Utilities,138.84
+E00244,2025-09-15,Harbor,Marketing,148.25
+E00245,2025-09-15,Harbor,Other,107.33
+E00246,2025-09-15,Midtown,Payroll,1319.61
+E00247,2025-09-15,Midtown,Rent,426.77
+E00248,2025-09-15,Midtown,Utilities,149.44
+E00249,2025-09-15,Midtown,Marketing,170.25
+E00250,2025-09-15,Midtown,Other,87.72
+E00251,2025-09-15,North Market,Payroll,1024.42
+E00252,2025-09-15,North Market,Rent,398.62
+E00253,2025-09-15,North Market,Utilities,125.17
+E00254,2025-09-15,North Market,Marketing,147.32
+E00255,2025-09-15,North Market,Other,94.81
+E00256,2025-09-15,Riverside,Payroll,1094.55
+E00257,2025-09-15,Riverside,Rent,355.23
+E00258,2025-09-15,Riverside,Utilities,105.08
+E00259,2025-09-15,Riverside,Marketing,148.65
+E00260,2025-09-15,Riverside,Other,80.08
+E00261,2025-09-15,Old Town,Payroll,942.97
+E00262,2025-09-15,Old Town,Rent,388.39
+E00263,2025-09-15,Old Town,Utilities,116.23
+E00264,2025-09-15,Old Town,Marketing,119.74
+E00265,2025-09-15,Old Town,Other,64.46
+E00266,2025-09-15,West End,Payroll,874.52
+E00267,2025-09-15,West End,Rent,322.32
+E00268,2025-09-15,West End,Utilities,101.3
+E00269,2025-09-15,West End,Marketing,120.99
+E00270,2025-09-15,West End,Other,66.18
+E00271,2025-10-15,Harbor,Payroll,1481.5
+E00272,2025-10-15,Harbor,Rent,500.84
+E00273,2025-10-15,Harbor,Utilities,140.1
+E00274,2025-10-15,Harbor,Marketing,178.25
+E00275,2025-10-15,Harbor,Other,107.82
+E00276,2025-10-15,Midtown,Payroll,1130.21
+E00277,2025-10-15,Midtown,Rent,543.92
+E00278,2025-10-15,Midtown,Utilities,120.12
+E00279,2025-10-15,Midtown,Marketing,145.99
+E00280,2025-10-15,Midtown,Other,84.53
+E00281,2025-10-15,North Market,Payroll,1081.82
+E00282,2025-10-15,North Market,Rent,437.28
+E00283,2025-10-15,North Market,Utilities,120.54
+E00284,2025-10-15,North Market,Marketing,154.61
+E00285,2025-10-15,North Market,Other,90.55
+E00286,2025-10-15,Riverside,Payroll,1001.16
+E00287,2025-10-15,Riverside,Rent,414.68
+E00288,2025-10-15,Riverside,Utilities,115.87
+E00289,2025-10-15,Riverside,Marketing,137.74
+E00290,2025-10-15,Riverside,Other,80.19
+E00291,2025-10-15,Old Town,Payroll,972.2
+E00292,2025-10-15,Old Town,Rent,407.18
+E00293,2025-10-15,Old Town,Utilities,99.33
+E00294,2025-10-15,Old Town,Marketing,127.2
+E00295,2025-10-15,Old Town,Other,78.29
+E00296,2025-10-15,West End,Payroll,998.22
+E00297,2025-10-15,West End,Rent,355.55
+E00298,2025-10-15,West End,Utilities,94.66
+E00299,2025-10-15,West End,Marketing,113.36
+E00300,2025-10-15,West End,Other,76.68
+E00301,2025-11-15,Harbor,Payroll,1250.87
+E00302,2025-11-15,Harbor,Rent,454.02
+E00303,2025-11-15,Harbor,Utilities,157.53
+E00304,2025-11-15,Harbor,Marketing,244.33
+E00305,2025-11-15,Harbor,Other,94.41
+E00306,2025-11-15,Midtown,Payroll,1067.23
+E00307,2025-11-15,Midtown,Rent,387.98
+E00308,2025-11-15,Midtown,Utilities,129.27
+E00309,2025-11-15,Midtown,Marketing,226.25
+E00310,2025-11-15,Midtown,Other,102.97
+E00311,2025-11-15,North Market,Payroll,1115.97
+E00312,2025-11-15,North Market,Rent,380.97
+E00313,2025-11-15,North Market,Utilities,120.97
+E00314,2025-11-15,North Market,Marketing,223.24
+E00315,2025-11-15,North Market,Other,84.19
+E00316,2025-11-15,Riverside,Payroll,1088.34
+E00317,2025-11-15,Riverside,Rent,421.25
+E00318,2025-11-15,Riverside,Utilities,124.3
+E00319,2025-11-15,Riverside,Marketing,198.04
+E00320,2025-11-15,Riverside,Other,88.03
+E00321,2025-11-15,Old Town,Payroll,849.33
+E00322,2025-11-15,Old Town,Rent,415.5
+E00323,2025-11-15,Old Town,Utilities,94.4
+E00324,2025-11-15,Old Town,Marketing,182.3
+E00325,2025-11-15,Old Town,Other,77.07
+E00326,2025-11-15,West End,Payroll,840.61
+E00327,2025-11-15,West End,Rent,319.21
+E00328,2025-11-15,West End,Utilities,104.96
+E00329,2025-11-15,West End,Marketing,174.31
+E00330,2025-11-15,West End,Other,70.85
+E00331,2025-12-15,Harbor,Payroll,1253.21
+E00332,2025-12-15,Harbor,Rent,548.27
+E00333,2025-12-15,Harbor,Utilities,141.77
+E00334,2025-12-15,Harbor,Marketing,238.06
+E00335,2025-12-15,Harbor,Other,102.12
+E00336,2025-12-15,Midtown,Payroll,1406.37
+E00337,2025-12-15,Midtown,Rent,434.11
+E00338,2025-12-15,Midtown,Utilities,144.06
+E00339,2025-12-15,Midtown,Marketing,193.01
+E00340,2025-12-15,Midtown,Other,89.15
+E00341,2025-12-15,North Market,Payroll,1056.42
+E00342,2025-12-15,North Market,Rent,418.15
+E00343,2025-12-15,North Market,Utilities,121.06
+E00344,2025-12-15,North Market,Marketing,200.12
+E00345,2025-12-15,North Market,Other,83.03
+E00346,2025-12-15,Riverside,Payroll,1128.37
+E00347,2025-12-15,Riverside,Rent,371.65
+E00348,2025-12-15,Riverside,Utilities,124.17
+E00349,2025-12-15,Riverside,Marketing,201.58
+E00350,2025-12-15,Riverside,Other,77.38
+E00351,2025-12-15,Old Town,Payroll,929.2
+E00352,2025-12-15,Old Town,Rent,373.03
+E00353,2025-12-15,Old Town,Utilities,122.92
+E00354,2025-12-15,Old Town,Marketing,173.2
+E00355,2025-12-15,Old Town,Other,98.37
+E00356,2025-12-15,West End,Payroll,932.8
+E00357,2025-12-15,West End,Rent,353.27
+E00358,2025-12-15,West End,Utilities,107.48
+E00359,2025-12-15,West End,Marketing,143.24
+E00360,2025-12-15,West End,Other,77.68
+E00361,2026-01-15,Harbor,Payroll,1153.91
+E00362,2026-01-15,Harbor,Rent,532.83
+E00363,2026-01-15,Harbor,Utilities,139.89
+E00364,2026-01-15,Harbor,Marketing,166.3
+E00365,2026-01-15,Harbor,Other,117.49
+E00366,2026-01-15,Midtown,Payroll,1177.63
+E00367,2026-01-15,Midtown,Rent,410.1
+E00368,2026-01-15,Midtown,Utilities,145.51
+E00369,2026-01-15,Midtown,Marketing,148.85
+E00370,2026-01-15,Midtown,Other,105.85
+E00371,2026-01-15,North Market,Payroll,1080.19
+E00372,2026-01-15,North Market,Rent,381.95
+E00373,2026-01-15,North Market,Utilities,131.21
+E00374,2026-01-15,North Market,Marketing,155.19
+E00375,2026-01-15,North Market,Other,73.61
+E00376,2026-01-15,Riverside,Payroll,1024.11
+E00377,2026-01-15,Riverside,Rent,410.81
+E00378,2026-01-15,Riverside,Utilities,119.72
+E00379,2026-01-15,Riverside,Marketing,140.13
+E00380,2026-01-15,Riverside,Other,87.95
+E00381,2026-01-15,Old Town,Payroll,996.27
+E00382,2026-01-15,Old Town,Rent,373.97
+E00383,2026-01-15,Old Town,Utilities,107.26
+E00384,2026-01-15,Old Town,Marketing,133.42
+E00385,2026-01-15,Old Town,Other,73.85
+E00386,2026-01-15,West End,Payroll,814.36
+E00387,2026-01-15,West End,Rent,315.37
+E00388,2026-01-15,West End,Utilities,100.04
+E00389,2026-01-15,West End,Marketing,113.96
+E00390,2026-01-15,West End,Other,70.55
+E00391,2026-02-15,Harbor,Payroll,1408.79
+E00392,2026-02-15,Harbor,Rent,492.43
+E00393,2026-02-15,Harbor,Utilities,147.92
+E00394,2026-02-15,Harbor,Marketing,173.87
+E00395,2026-02-15,Harbor,Other,113.86
+E00396,2026-02-15,Midtown,Payroll,1334.02
+E00397,2026-02-15,Midtown,Rent,446.99
+E00398,2026-02-15,Midtown,Utilities,143.0
+E00399,2026-02-15,Midtown,Marketing,189.55
+E00400,2026-02-15,Midtown,Other,87.69
+E00401,2026-02-15,North Market,Payroll,1161.02
+E00402,2026-02-15,North Market,Rent,367.17
+E00403,2026-02-15,North Market,Utilities,123.87
+E00404,2026-02-15,North Market,Marketing,147.78
+E00405,2026-02-15,North Market,Other,76.34
+E00406,2026-02-15,Riverside,Payroll,1113.06
+E00407,2026-02-15,Riverside,Rent,406.25
+E00408,2026-02-15,Riverside,Utilities,109.42
+E00409,2026-02-15,Riverside,Marketing,145.6
+E00410,2026-02-15,Riverside,Other,88.95
+E00411,2026-02-15,Old Town,Payroll,828.74
+E00412,2026-02-15,Old Town,Rent,285.0
+E00413,2026-02-15,Old Town,Utilities,108.86
+E00414,2026-02-15,Old Town,Marketing,124.35
+E00415,2026-02-15,Old Town,Other,85.11
+E00416,2026-02-15,West End,Payroll,857.5
+E00417,2026-02-15,West End,Rent,352.39
+E00418,2026-02-15,West End,Utilities,99.39
+E00419,2026-02-15,West End,Marketing,107.68
+E00420,2026-02-15,West End,Other,71.56
+E00421,2026-03-15,Harbor,Payroll,1153.59
+E00422,2026-03-15,Harbor,Rent,448.61
+E00423,2026-03-15,Harbor,Utilities,376.18
+E00424,2026-03-15,Harbor,Marketing,161.17
+E00425,2026-03-15,Harbor,Other,102.06
+E00426,2026-03-15,Midtown,Payroll,1151.62
+E00427,2026-03-15,Midtown,Rent,473.17
+E00428,2026-03-15,Midtown,Utilities,119.59
+E00429,2026-03-15,Midtown,Marketing,160.76
+E00430,2026-03-15,Midtown,Other,92.58
+E00431,2026-03-15,North Market,Payroll,1097.84
+E00432,2026-03-15,North Market,Rent,430.2
+E00433,2026-03-15,North Market,Utilities,125.05
+E00434,2026-03-15,North Market,Marketing,138.26
+E00435,2026-03-15,North Market,Other,87.71
+E00436,2026-03-15,Riverside,Payroll,989.39
+E00437,2026-03-15,Riverside,Rent,441.4
+E00438,2026-03-15,Riverside,Utilities,118.57
+E00439,2026-03-15,Riverside,Marketing,142.95
+E00440,2026-03-15,Riverside,Other,75.3
+E00441,2026-03-15,Old Town,Payroll,913.19
+E00442,2026-03-15,Old Town,Rent,380.34
+E00443,2026-03-15,Old Town,Utilities,108.56
+E00444,2026-03-15,Old Town,Marketing,131.06
+E00445,2026-03-15,Old Town,Other,67.18
+E00446,2026-03-15,West End,Payroll,828.15
+E00447,2026-03-15,West End,Rent,337.3
+E00448,2026-03-15,West End,Utilities,109.88
+E00449,2026-03-15,West End,Marketing,104.53
+E00450,2026-03-15,West End,Other,65.81
+E00451,2026-04-15,Harbor,Payroll,1098.63
+E00452,2026-04-15,Harbor,Rent,512.41
+E00453,2026-04-15,Harbor,Utilities,159.42
+E00454,2026-04-15,Harbor,Marketing,181.68
+E00455,2026-04-15,Harbor,Other,108.19
+E00456,2026-04-15,Midtown,Payroll,1094.66
+E00457,2026-04-15,Midtown,Rent,476.14
+E00458,2026-04-15,Midtown,Utilities,127.74
+E00459,2026-04-15,Midtown,Marketing,164.58
+E00460,2026-04-15,Midtown,Other,99.67
+E00461,2026-04-15,North Market,Payroll,1057.82
+E00462,2026-04-15,North Market,Rent,448.28
+E00463,2026-04-15,North Market,Utilities,122.08
+E00464,2026-04-15,North Market,Marketing,152.41
+E00465,2026-04-15,North Market,Other,99.97
+E00466,2026-04-15,Riverside,Payroll,1067.39
+E00467,2026-04-15,Riverside,Rent,379.22
+E00468,2026-04-15,Riverside,Utilities,113.36
+E00469,2026-04-15,Riverside,Marketing,151.41
+E00470,2026-04-15,Riverside,Other,89.81
+E00471,2026-04-15,Old Town,Payroll,952.89
+E00472,2026-04-15,Old Town,Rent,330.37
+E00473,2026-04-15,Old Town,Utilities,101.42
+E00474,2026-04-15,Old Town,Marketing,133.74
+E00475,2026-04-15,Old Town,Other,80.72
+E00476,2026-04-15,West End,Payroll,948.47
+E00477,2026-04-15,West End,Rent,291.91
+E00478,2026-04-15,West End,Utilities,107.39
+E00479,2026-04-15,West End,Marketing,134.84
+E00480,2026-04-15,West End,Other,58.58
+E00481,2026-05-15,Harbor,Payroll,1280.49
+E00482,2026-05-15,Harbor,Rent,528.63
+E00483,2026-05-15,Harbor,Utilities,130.9
+E00484,2026-05-15,Harbor,Marketing,170.27
+E00485,2026-05-15,Harbor,Other,108.06
+E00486,2026-05-15,Midtown,Payroll,1139.98
+E00487,2026-05-15,Midtown,Rent,450.66
+E00488,2026-05-15,Midtown,Utilities,137.85
+E00489,2026-05-15,Midtown,Marketing,149.47
+E00490,2026-05-15,Midtown,Other,88.36
+E00491,2026-05-15,North Market,Payroll,1119.49
+E00492,2026-05-15,North Market,Rent,452.36
+E00493,2026-05-15,North Market,Utilities,127.29
+E00494,2026-05-15,North Market,Marketing,164.6
+E00495,2026-05-15,North Market,Other,90.31
+E00496,2026-05-15,Riverside,Payroll,1171.54
+E00497,2026-05-15,Riverside,Rent,403.78
+E00498,2026-05-15,Riverside,Utilities,119.83
+E00499,2026-05-15,Riverside,Marketing,146.4
+E00500,2026-05-15,Riverside,Other,79.38
+E00501,2026-05-15,Old Town,Payroll,899.89
+E00502,2026-05-15,Old Town,Rent,347.91
+E00503,2026-05-15,Old Town,Utilities,104.65
+E00504,2026-05-15,Old Town,Marketing,152.44
+E00505,2026-05-15,Old Town,Other,87.92
+E00506,2026-05-15,West End,Payroll,860.31
+E00507,2026-05-15,West End,Rent,333.54
+E00508,2026-05-15,West End,Utilities,84.57
+E00509,2026-05-15,West End,Marketing,112.72
+E00510,2026-05-15,West End,Other,67.07
+E00511,2026-06-15,Harbor,Payroll,1238.76
+E00512,2026-06-15,Harbor,Rent,478.83
+E00513,2026-06-15,Harbor,Utilities,148.76
+E00514,2026-06-15,Harbor,Marketing,187.18
+E00515,2026-06-15,Harbor,Other,98.04
+E00516,2026-06-15,Midtown,Payroll,1314.37
+E00517,2026-06-15,Midtown,Rent,475.31
+E00518,2026-06-15,Midtown,Utilities,144.63
+E00519,2026-06-15,Midtown,Marketing,158.45
+E00520,2026-06-15,Midtown,Other,99.99
+E00521,2026-06-15,North Market,Payroll,1118.29
+E00522,2026-06-15,North Market,Rent,468.78
+E00523,2026-06-15,North Market,Utilities,129.65
+E00524,2026-06-15,North Market,Marketing,158.91
+E00525,2026-06-15,North Market,Other,84.08
+E00526,2026-06-15,Riverside,Payroll,1121.3
+E00527,2026-06-15,Riverside,Rent,363.34
+E00528,2026-06-15,Riverside,Utilities,112.55
+E00529,2026-06-15,Riverside,Marketing,145.1
+E00530,2026-06-15,Riverside,Other,76.1
+E00531,2026-06-15,Old Town,Payroll,889.34
+E00532,2026-06-15,Old Town,Rent,347.28
+E00533,2026-06-15,Old Town,Utilities,112.3
+E00534,2026-06-15,Old Town,Marketing,130.38
+E00535,2026-06-15,Old Town,Other,82.94
+E00536,2026-06-15,West End,Payroll,1006.4
+E00537,2026-06-15,West End,Rent,351.39
+E00538,2026-06-15,West End,Utilities,96.93
+E00539,2026-06-15,West End,Marketing,125.16
+E00540,2026-06-15,West End,Other,66.6
+E00541,2026-07-15,Harbor,Payroll,1274.88
+E00542,2026-07-15,Harbor,Rent,592.57
+E00543,2026-07-15,Harbor,Utilities,144.17
+E00544,2026-07-15,Harbor,Marketing,180.92
+E00545,2026-07-15,Harbor,Other,102.44
+E00546,2026-07-15,Midtown,Payroll,1150.05
+E00547,2026-07-15,Midtown,Rent,480.01
+E00548,2026-07-15,Midtown,Utilities,122.67
+E00549,2026-07-15,Midtown,Marketing,161.81
+E00550,2026-07-15,Midtown,Other,86.27
+E00551,2026-07-15,North Market,Payroll,1206.78
+E00552,2026-07-15,North Market,Rent,453.57
+E00553,2026-07-15,North Market,Utilities,116.48
+E00554,2026-07-15,North Market,Marketing,128.56
+E00555,2026-07-15,North Market,Other,90.77
+E00556,2026-07-15,Riverside,Payroll,1025.63
+E00557,2026-07-15,Riverside,Rent,469.42
+E00558,2026-07-15,Riverside,Utilities,129.96
+E00559,2026-07-15,Riverside,Marketing,148.87
+E00560,2026-07-15,Riverside,Other,80.0
+E00561,2026-07-15,Old Town,Payroll,936.75
+E00562,2026-07-15,Old Town,Rent,381.55
+E00563,2026-07-15,Old Town,Utilities,112.11
+E00564,2026-07-15,Old Town,Marketing,124.95
+E00565,2026-07-15,Old Town,Other,69.44
+E00566,2026-07-15,West End,Payroll,1009.55
+E00567,2026-07-15,West End,Rent,345.27
+E00568,2026-07-15,West End,Utilities,104.01
+E00569,2026-07-15,West End,Marketing,113.97
+E00570,2026-07-15,West End,Other,78.72
+E00571,2026-08-15,Harbor,Payroll,1380.93
+E00572,2026-08-15,Harbor,Rent,502.47
+E00573,2026-08-15,Harbor,Utilities,148.71
+E00574,2026-08-15,Harbor,Marketing,180.68
+E00575,2026-08-15,Harbor,Other,104.46
+E00576,2026-08-15,Midtown,Payroll,1236.15
+E00577,2026-08-15,Midtown,Rent,476.39
+E00578,2026-08-15,Midtown,Utilities,133.81
+E00579,2026-08-15,Midtown,Marketing,149.49
+E00580,2026-08-15,Midtown,Other,95.87
+E00581,2026-08-15,North Market,Payroll,1142.36
+E00582,2026-08-15,North Market,Rent,443.59
+E00583,2026-08-15,North Market,Utilities,135.77
+E00584,2026-08-15,North Market,Marketing,165.24
+E00585,2026-08-15,North Market,Other,92.16
+E00586,2026-08-15,Riverside,Payroll,1043.47
+E00587,2026-08-15,Riverside,Rent,412.15
+E00588,2026-08-15,Riverside,Utilities,112.53
+E00589,2026-08-15,Riverside,Marketing,150.62
+E00590,2026-08-15,Riverside,Other,91.57
+E00591,2026-08-15,Old Town,Payroll,1030.15
+E00592,2026-08-15,Old Town,Rent,388.67
+E00593,2026-08-15,Old Town,Utilities,107.23
+E00594,2026-08-15,Old Town,Marketing,128.43
+E00595,2026-08-15,Old Town,Other,76.42
+E00596,2026-08-15,West End,Payroll,833.7
+E00597,2026-08-15,West End,Rent,351.49
+E00598,2026-08-15,West End,Utilities,79.66
+E00599,2026-08-15,West End,Marketing,116.88
+E00600,2026-08-15,West End,Other,71.76
+E00601,2026-09-15,Harbor,Payroll,1521.35
+E00602,2026-09-15,Harbor,Rent,500.37
+E00603,2026-09-15,Harbor,Utilities,146.85
+E00604,2026-09-15,Harbor,Marketing,165.84
+E00605,2026-09-15,Harbor,Other,117.07
+E00606,2026-09-15,Midtown,Payroll,1114.12
+E00607,2026-09-15,Midtown,Rent,533.93
+E00608,2026-09-15,Midtown,Utilities,128.07
+E00609,2026-09-15,Midtown,Marketing,175.42
+E00610,2026-09-15,Midtown,Other,95.64
+E00611,2026-09-15,North Market,Payroll,1035.88
+E00612,2026-09-15,North Market,Rent,454.28
+E00613,2026-09-15,North Market,Utilities,135.92
+E00614,2026-09-15,North Market,Marketing,147.27
+E00615,2026-09-15,North Market,Other,87.39
+E00616,2026-09-15,Riverside,Payroll,997.16
+E00617,2026-09-15,Riverside,Rent,408.55
+E00618,2026-09-15,Riverside,Utilities,107.95
+E00619,2026-09-15,Riverside,Marketing,113.4
+E00620,2026-09-15,Riverside,Other,71.62
+E00621,2026-09-15,Old Town,Payroll,939.66
+E00622,2026-09-15,Old Town,Rent,343.16
+E00623,2026-09-15,Old Town,Utilities,108.24
+E00624,2026-09-15,Old Town,Marketing,126.88
+E00625,2026-09-15,Old Town,Other,73.25
+E00626,2026-09-15,West End,Payroll,839.08
+E00627,2026-09-15,West End,Rent,369.38
+E00628,2026-09-15,West End,Utilities,102.58
+E00629,2026-09-15,West End,Marketing,136.1
+E00630,2026-09-15,West End,Other,71.95
+E00631,2026-10-15,Harbor,Payroll,1097.5
+E00632,2026-10-15,Harbor,Rent,461.04
+E00633,2026-10-15,Harbor,Utilities,147.66
+E00634,2026-10-15,Harbor,Marketing,180.11
+E00635,2026-10-15,Harbor,Other,99.14
+E00636,2026-10-15,Midtown,Payroll,1115.69
+E00637,2026-10-15,Midtown,Rent,442.17
+E00638,2026-10-15,Midtown,Utilities,134.13
+E00639,2026-10-15,Midtown,Marketing,163.25
+E00640,2026-10-15,Midtown,Other,88.14
+E00641,2026-10-15,North Market,Payroll,1101.47
+E00642,2026-10-15,North Market,Rent,429.81
+E00643,2026-10-15,North Market,Utilities,122.58
+E00644,2026-10-15,North Market,Marketing,141.61
+E00645,2026-10-15,North Market,Other,91.96
+E00646,2026-10-15,Riverside,Payroll,1131.15
+E00647,2026-10-15,Riverside,Rent,388.29
+E00648,2026-10-15,Riverside,Utilities,112.06
+E00649,2026-10-15,Riverside,Marketing,147.07
+E00650,2026-10-15,Riverside,Other,75.99
+E00651,2026-10-15,Old Town,Payroll,864.02
+E00652,2026-10-15,Old Town,Rent,354.94
+E00653,2026-10-15,Old Town,Utilities,111.73
+E00654,2026-10-15,Old Town,Marketing,123.24
+E00655,2026-10-15,Old Town,Other,77.24
+E00656,2026-10-15,West End,Payroll,749.08
+E00657,2026-10-15,West End,Rent,360.33
+E00658,2026-10-15,West End,Utilities,111.69
+E00659,2026-10-15,West End,Marketing,113.49
+E00660,2026-10-15,West End,Other,73.78
+E00661,2026-11-15,Harbor,Payroll,1261.01
+E00662,2026-11-15,Harbor,Rent,504.18
+E00663,2026-11-15,Harbor,Utilities,143.7
+E00664,2026-11-15,Harbor,Marketing,233.38
+E00665,2026-11-15,Harbor,Other,97.22
+E00666,2026-11-15,Midtown,Payroll,1089.25
+E00667,2026-11-15,Midtown,Rent,501.5
+E00668,2026-11-15,Midtown,Utilities,118.52
+E00669,2026-11-15,Midtown,Marketing,220.89
+E00670,2026-11-15,Midtown,Other,95.59
+E00671,2026-11-15,North Market,Payroll,1077.69
+E00672,2026-11-15,North Market,Rent,443.36
+E00673,2026-11-15,North Market,Utilities,120.16
+E00674,2026-11-15,North Market,Marketing,211.5
+E00675,2026-11-15,North Market,Other,100.59
+E00676,2026-11-15,Riverside,Payroll,1017.25
+E00677,2026-11-15,Riverside,Rent,340.57
+E00678,2026-11-15,Riverside,Utilities,116.34
+E00679,2026-11-15,Riverside,Marketing,188.37
+E00680,2026-11-15,Riverside,Other,85.81
+E00681,2026-11-15,Old Town,Payroll,812.6
+E00682,2026-11-15,Old Town,Rent,382.18
+E00683,2026-11-15,Old Town,Utilities,105.75
+E00684,2026-11-15,Old Town,Marketing,188.86
+E00685,2026-11-15,Old Town,Other,74.34
+E00686,2026-11-15,West End,Payroll,939.42
+E00687,2026-11-15,West End,Rent,305.38
+E00688,2026-11-15,West End,Utilities,100.93
+E00689,2026-11-15,West End,Marketing,152.45
+E00690,2026-11-15,West End,Other,68.79
+E00691,2026-12-15,Harbor,Payroll,1542.33
+E00692,2026-12-15,Harbor,Rent,464.58
+E00693,2026-12-15,Harbor,Utilities,142.31
+E00694,2026-12-15,Harbor,Marketing,218.33
+E00695,2026-12-15,Harbor,Other,101.31
+E00696,2026-12-15,Midtown,Payroll,1173.16
+E00697,2026-12-15,Midtown,Rent,437.78
+E00698,2026-12-15,Midtown,Utilities,151.63
+E00699,2026-12-15,Midtown,Marketing,240.36
+E00700,2026-12-15,Midtown,Other,89.23
+E00701,2026-12-15,North Market,Payroll,1147.75
+E00702,2026-12-15,North Market,Rent,407.09
+E00703,2026-12-15,North Market,Utilities,112.2
+E00704,2026-12-15,North Market,Marketing,190.77
+E00705,2026-12-15,North Market,Other,79.3
+E00706,2026-12-15,Riverside,Payroll,1101.64
+E00707,2026-12-15,Riverside,Rent,375.39
+E00708,2026-12-15,Riverside,Utilities,128.96
+E00709,2026-12-15,Riverside,Marketing,193.86
+E00710,2026-12-15,Riverside,Other,80.78
+E00711,2026-12-15,Old Town,Payroll,919.52
+E00712,2026-12-15,Old Town,Rent,422.14
+E00713,2026-12-15,Old Town,Utilities,109.28
+E00714,2026-12-15,Old Town,Marketing,171.39
+E00715,2026-12-15,Old Town,Other,82.3
+E00716,2026-12-15,West End,Payroll,920.73
+E00717,2026-12-15,West End,Rent,318.88
+E00718,2026-12-15,West End,Utilities,100.84
+E00719,2026-12-15,West End,Marketing,142.12
+E00720,2026-12-15,West End,Other,71.22
