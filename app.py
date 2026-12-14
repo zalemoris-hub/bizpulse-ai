@@ -94,7 +94,8 @@ def inject_styles() -> None:
       [data-testid="stSidebar"] [data-testid="stRadio"] label:hover { background:#163955; }
       [data-testid="stSidebar"] [data-testid="stRadio"] label:has(input:checked) { background:#155E63; box-shadow:inset 3px 0 #5EEAD4; }
       [data-testid="stHeader"] { background:rgba(243,246,249,.96); }
-      .block-container { max-width:1500px; padding-top:2.5rem; padding-bottom:3rem; }
+      .block-container { max-width:1500px; width:100%; min-width:0; padding-top:2.5rem; padding-bottom:3rem; }
+      [data-testid="stMainBlockContainer"], [data-testid="stHorizontalBlock"], [data-testid="stColumn"] { min-width:0; }
       h1,h2,h3,h4 { font-family:'Manrope',sans-serif; letter-spacing:-.035em; color:#0B1F33!important; }
       h1 { font-size:2rem!important; font-weight:800!important; }
       h2 { font-size:1.35rem!important; font-weight:750!important; }
@@ -141,6 +142,7 @@ def inject_styles() -> None:
       [data-testid="stMain"] [data-testid="stButton"] button { transition:transform .16s ease, box-shadow .16s ease, background .16s ease; }
       [data-testid="stMain"] [data-testid="stButton"] button:hover { transform:translateY(-1px); box-shadow:0 5px 14px rgba(11,31,51,.10); }
       .st-key-topnav_home button, .st-key-topnav_about button, .st-key-topnav_contact button { width:100%; font-weight:700; }
+      .st-key-responsive_navigation { display:none; }
       @keyframes bp-slide-in { from { opacity:0; transform:translateX(10px) scale(.99); } to { opacity:1; transform:translateX(0) scale(1); } }
       .st-key-brand_home button { width:100%; text-align:left; justify-content:flex-start; border:0!important; background:transparent!important; color:#FFFFFF!important; padding:4px 0 0!important; font-family:'Manrope',sans-serif; font-size:1.42rem; font-weight:800; letter-spacing:-.045em; }
       .st-key-brand_home button:hover { color:#8DE7D9!important; }
@@ -160,19 +162,52 @@ def inject_styles() -> None:
       [data-testid="stMain"] [data-testid="stAlert"] { color:#102A43; border-radius:10px; }
       .bp-divider { border:0; border-top:1px solid #E2E8F0; margin:1rem 0; }
       @media (max-width: 850px) {
-        .block-container { padding:2.3rem .8rem 2rem; }
-        [data-testid="stHorizontalBlock"] { flex-wrap:wrap!important; gap:.75rem!important; }
-        [data-testid="stHorizontalBlock"] > [data-testid="column"] { flex:1 1 calc(50% - .75rem)!important; min-width:calc(50% - .75rem)!important; }
-        [data-testid="stHorizontalBlock"]:has(.st-key-topnav_home) { flex-wrap:nowrap!important; gap:.25rem!important; }
-        [data-testid="stHorizontalBlock"]:has(.st-key-topnav_home) > [data-testid="column"] { flex:1 1 0!important; min-width:0!important; }
-        .st-key-topnav_home button, .st-key-topnav_about button, .st-key-topnav_contact button { padding:.4rem .15rem!important; font-size:.78rem!important; }
-        [data-testid="stHorizontalBlock"]:has(.st-key-carousel_previous) { flex-wrap:nowrap!important; gap:.25rem!important; }
-        [data-testid="stHorizontalBlock"]:has(.st-key-carousel_previous) > [data-testid="column"] { flex:1 1 0!important; min-width:0!important; }
-        [data-testid="stMetric"] { min-height:104px; padding:15px 15px 12px; }
+        [data-testid="stSidebar"], [data-testid="stSidebarCollapsedControl"] { display:none!important; }
+        [data-testid="stMain"] { width:100%!important; min-width:0!important; }
+        .block-container { max-width:100%; padding:4.5rem 1rem 2rem; }
+        [data-testid="stHorizontalBlock"] { flex-wrap:wrap!important; gap:.75rem!important; width:100%; }
+        [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] { flex:1 1 calc(50% - .75rem)!important; min-width:0!important; width:auto!important; }
+        [data-testid="stHorizontalBlock"]:has([data-testid="stMetric"]) { flex-wrap:wrap!important; }
+        [data-testid="stHorizontalBlock"]:has([data-testid="stMetric"]) > [data-testid="stColumn"] { flex:1 1 calc(50% - .5rem)!important; min-width:0!important; }
+        [data-testid="stHorizontalBlock"]:has(.st-key-topnav_home) { flex-wrap:nowrap!important; gap:.35rem!important; }
+        [data-testid="stHorizontalBlock"]:has(.st-key-topnav_home) > [data-testid="stColumn"] { flex:1 1 0!important; min-width:0!important; }
+        [data-testid="stHorizontalBlock"]:has(.st-key-topnav_home) > [data-testid="stColumn"]:first-child,
+        [data-testid="stHorizontalBlock"]:has(.st-key-topnav_home) > [data-testid="stColumn"]:last-child { display:none!important; }
+        .st-key-topnav_home button, .st-key-topnav_about button, .st-key-topnav_contact button { padding:.48rem .2rem!important; font-size:.8rem!important; white-space:nowrap!important; }
+        .st-key-responsive_navigation { display:block!important; margin:.15rem 0 .7rem; }
+        .st-key-responsive_navigation [data-baseweb="select"] > div { min-height:44px; }
+        [data-testid="stForm"] [data-testid="stHorizontalBlock"] { flex-wrap:nowrap!important; gap:.5rem!important; }
+        [data-testid="stForm"] [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] { min-width:0!important; }
+        [data-testid="stForm"] [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]:first-child { flex:1 1 auto!important; }
+        [data-testid="stForm"] [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]:last-child { flex:0 0 110px!important; }
+        .st-key-home_carousel [data-testid="stHorizontalBlock"]:has(.st-key-carousel_previous) { flex-wrap:nowrap!important; gap:.35rem!important; }
+        .st-key-home_carousel [data-testid="stHorizontalBlock"]:has(.st-key-carousel_previous) > [data-testid="stColumn"] { flex:1 1 0!important; min-width:0!important; }
+        [data-testid="stPlotlyChart"], [data-testid="stDataFrame"], [data-testid="stTable"] { max-width:100%; }
+        [data-testid="stPlotlyChart"] iframe, [data-testid="stPlotlyChart"] > div { max-width:100%!important; }
+        [data-testid="stMetric"] { min-height:102px; padding:13px 13px 10px; }
+        [data-testid="stMetricValue"] { font-size:1.35rem; }
         h1 { font-size:1.65rem!important; }
+        .bp-hero { padding:24px; }
+        .bp-hero h1 { font-size:2rem!important; }
       }
       @media (max-width: 480px) {
-        [data-testid="stHorizontalBlock"] > [data-testid="column"] { flex:1 1 100%!important; min-width:100%!important; }
+        .block-container { padding:4.5rem .72rem 1.5rem; }
+        [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] { flex:1 1 100%!important; min-width:0!important; }
+        [data-testid="stHorizontalBlock"]:has([data-testid="stMetric"]) > [data-testid="stColumn"] { flex:1 1 calc(50% - .4rem)!important; min-width:0!important; }
+        [data-testid="stHorizontalBlock"]:has(.st-key-topnav_home) > [data-testid="stColumn"] { flex:1 1 0!important; min-width:0!important; }
+        .st-key-home_carousel [data-testid="stHorizontalBlock"]:has(.st-key-carousel_previous) { flex-wrap:nowrap!important; gap:.35rem!important; }
+        .st-key-home_carousel [data-testid="stHorizontalBlock"]:has(.st-key-carousel_previous) > [data-testid="stColumn"] { flex:1 1 0!important; min-width:0!important; }
+        .st-key-topnav_home button, .st-key-topnav_about button, .st-key-topnav_contact button { font-size:.74rem!important; }
+        [data-testid="stForm"] [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]:first-child { flex:1 1 auto!important; }
+        [data-testid="stForm"] [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]:last-child { flex:0 0 86px!important; }
+        [data-testid="stMetric"] { min-height:94px; padding:12px 10px 9px; }
+        [data-testid="stMetricValue"] { font-size:1.2rem; }
+        [data-testid="stMetricLabel"] { font-size:.78rem; }
+        .bp-hero { padding:20px 18px; border-radius:17px; }
+        .bp-hero h1 { font-size:1.7rem!important; }
+        .bp-hero p { font-size:.94rem; }
+        .bp-feature, .bp-step, .bp-card { padding:15px; }
+        [data-testid="stPlotlyChart"] { padding:3px; }
       }
     </style>
     """, unsafe_allow_html=True)
@@ -206,6 +241,16 @@ def sync_workspace_page() -> None:
     st.session_state.active_page = st.session_state.workspace_page
     st.session_state.global_search_result = None
     st.session_state.global_search_input = ""
+
+
+def sync_responsive_page() -> None:
+    selected = st.session_state.get("responsive_navigation")
+    if selected in NAVIGATION:
+        st.session_state.active_page = selected
+        if selected in SIDEBAR_NAVIGATION:
+            st.session_state.workspace_page = selected
+        st.session_state.global_search_result = None
+        st.session_state.global_search_input = ""
 
 
 def ensure_sample_files() -> None:
@@ -472,6 +517,10 @@ def render_global_search_results() -> None:
 
 
 def render_top_navigation(transactions: pd.DataFrame) -> None:
+    if st.session_state.get("responsive_navigation") != st.session_state.active_page:
+        st.session_state.responsive_navigation = st.session_state.active_page
+    st.selectbox("Workspace", NAVIGATION, key="responsive_navigation",
+                 label_visibility="collapsed", on_change=sync_responsive_page)
     st.markdown("<div class='bp-topnav-caption'>BizPulse AI</div>", unsafe_allow_html=True)
     nav_cols = st.columns([2.1, 1.1, 1.25, 1.2, 2.1], gap="small")
     nav_keys = [("Home", "topnav_home"), ("About Us", "topnav_about"), ("Contact Us", "topnav_contact")]
